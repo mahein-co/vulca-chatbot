@@ -1,0 +1,26 @@
+# FastAPI et serveur
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.0
+
+# LangChain
+langchain==0.3.14
+langchain-community==0.3.14
+langchain-chroma==0.1.4
+langchain-openai==0.2.14
+langchain-core==0.3.29
+
+# Base de données et embeddings
+chromadb==0.5.20
+psycopg2-binary==2.9.9
+
+# OpenAI
+openai==1.61.0
+
+# Utilitaires
+python-dotenv==1.0.0
+numpy==1.26.4
+pandas==2.2.0
+
+# statistique et modèle
+statsmodels==0.14.5

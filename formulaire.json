@@ -1,0 +1,1009 @@
+{
+    "audience": "artisan",
+    "code": "signup-form-artisan-plombier",
+    "endpoint": null,
+    "linkId": 0,
+    "linkType": "signupform",
+    "method": null,
+    "questionnaire": [
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 1,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Dans quelle région exercez-vous principalement ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "admin_entity"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Dans quelle ville vous situez-vous ou intervenez-vous ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "city"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Depuis combien d'années exercez-vous le métier de plombier ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "number",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "yearsExperience"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Informations de base"
+          },
+          {
+            "locale": "en",
+            "name": "Basic Information"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      },
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 2,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Téléchargez le logo de votre entreprise (facultatif)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "uploadfile",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "companyLogo"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Nom de votre entreprise (laisser vide si indépendant)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "companyName"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [
+              {
+                "translations": [
+                  {
+                    "label": "Auto-entrepreneur",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "auto-entrepreneur"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "EURL",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "eurl"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "SARL",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "sarl"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "SAS",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "sas"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "SASU",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "sasu"
+              }
+            ],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Quelle est la forme juridique de votre entreprise ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "select",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "legalForm"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Numéro SIRET de l'entreprise ou de l'artisan",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "siret_entity"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Numéro RCS (facultatif)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "rcs_number"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Décrivez brièvement votre entreprise ou votre activité de plombier",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "textarea",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "companyDescription"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Site web de l'entreprise (facultatif)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "companyWebsite"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Votre assurance décennale et/ou garantie professionnelle (nom + n° police)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "insurance"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Ajouter une preuve de votre assurance professionnelle (facultatif)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "uploadfile",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "insuranceDocument"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Informations sur l'entreprise"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      },
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 3,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Numéro de téléphone principal pour vous joindre",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "phone"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Numéro de téléphone secondaire (facultatif)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "secondary_phone"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Adresse complète (siège ou domicile)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "address"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Code postal",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "zipcode"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Coordonnées"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      },
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 4,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [
+              {
+                "translations": [
+                  {
+                    "label": "Installation sanitaire",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "installation_sanitaire"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Pose et réparation de chauffe-eau",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "chauffe_eau"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Débouchage de canalisations",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "debouchage_canalisation"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Recherche et réparation de fuites",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "recherche_fuite"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Pose d'appareils de chauffage plomberie",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "chauffage_plomberie"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Rénovation salle de bain/WC",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "rénovation_salle_de_bain"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Autre (précisez ci-dessous)",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "autre"
+              }
+            ],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Sélectionnez vos spécialités en plomberie",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "speciality",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "specialities"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Si 'Autre', décrivez vos autres compétences ou spécialités",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "textarea",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "otherSpecialitiesDescription"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [
+              {
+                "translations": [
+                  {
+                    "label": "Urgence & dépannage",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "urgence_depannage"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Contrat d'entretien",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "contrat_entretien"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Nouvelle installation",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "nouvelle_installation"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Rénovation",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "renovation"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Conseil et diagnostic",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "conseil_diagnostic"
+              }
+            ],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Types d'interventions proposées",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "multiselect",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "interventionTypes"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Services & spécialités"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      },
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 5,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Quelles sont vos horaires d'ouverture habituels ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "openingHours"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [
+              {
+                "translations": [
+                  {
+                    "label": "Lundi",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "lundi"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Mardi",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "mardi"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Mercredi",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "mercredi"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Jeudi",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "jeudi"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Vendredi",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "vendredi"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Samedi",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "samedi"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Dimanche",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "dimanche"
+              }
+            ],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Quels jours de la semaine êtes-vous disponible ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "multiselect",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "joursIntervention"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Remarques ou précisions sur vos jours/horaires d'intervention",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "textarea",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "availabilityRemarks"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Disponibilité"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      },
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 6,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [
+              {
+                "translations": [
+                  {
+                    "label": "CAP Plomberie",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "cap_plomberie"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "BEP Installations thermiques/sanitaires",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "bep_thermique"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Qualification RGE",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "qualification_rge"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Attestation Gaz",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "attestation_gaz"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Aucun",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "aucun"
+              }
+            ],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Quelles certifications/diplômes détenez-vous ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "multiselect",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "certifications"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Joindre vos diplômes et attestations (facultatif)",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "uploadfile",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "diplomaDocuments"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Diplômes et certifications"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      },
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 7,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Quel est votre tarif horaire (indiquez le montant TTC)?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "text",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "tarifHoraire"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [
+              {
+                "translations": [
+                  {
+                    "label": "Oui",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "oui"
+              },
+              {
+                "translations": [
+                  {
+                    "label": "Non",
+                    "locale": "fr"
+                  }
+                ],
+                "type": "text",
+                "value": "non"
+              }
+            ],
+            "required": false,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Proposez-vous les devis gratuits ?",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "multiselect",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "freeEstimate"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Tarifs & devis"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      },
+      {
+        "createdAt": "2025-06-25T16:36:15.367Z",
+        "logoImage": "",
+        "order": 8,
+        "questions": [
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Adresse email pour la création du compte",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "email",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "email"
+          },
+          {
+            "alternativeLabels": [],
+            "createdAt": "2025-06-25T16:36:15.367Z",
+            "endpoint": "",
+            "method": null,
+            "options": [],
+            "required": true,
+            "translations": [
+              {
+                "errorMessages": [],
+                "label": "Créer un mot de passe pour votre compte",
+                "locale": "fr",
+                "tooltip": ""
+              }
+            ],
+            "type": "password",
+            "updatedAt": "2025-06-25T16:36:15.367Z",
+            "validator": "",
+            "variableName": "password"
+          }
+        ],
+        "translations": [
+          {
+            "locale": "fr",
+            "name": "Authentification"
+          }
+        ],
+        "updatedAt": "2025-06-25T16:36:15.367Z"
+      }
+    ],
+    "translations": [
+      {
+        "locale": "fr",
+        "name": "Formulaire d'inscription Artisan Plombier"
+      }
+    ],
+    "updatedAt": "2025-06-25T16:36:15.367Z"
+  }
